@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:48:12.417Z",
+  "generated_at": "2026-11-29T01:11:42.135Z",
   "shops": [
     {
       "domain": "",
@@ -467,7 +467,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/blivakker-trumf",
       "sasbonus": "",
-      "trumfbonus": "4,6 % (62.1 poeng / 100kr)"
+      "trumfbonus": "3,1 % (41.9 poeng / 100kr)"
     },
     {
       "domain": "bodystore.no",
@@ -539,7 +539,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/bubbleroom/01896309-b8ae-7129-9039-516c2dbedf13",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfbubbleroom",
       "sasbonus": "30 poeng / 100kr",
-      "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
+      "trumfbonus": "3,1 % (41.9 poeng / 100kr)"
     },
     {
       "domain": "budget.no",
@@ -800,7 +800,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/drommerom-trumf",
       "sasbonus": "",
-      "trumfbonus": "11,7 % (157.9 poeng / 100kr)"
+      "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
     },
     {
       "domain": "dustinhome.no",
@@ -1106,7 +1106,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/floyd/01a06151-88c0-71f9-b828-a3dee7388d69",
       "trumfurl": "https://trumfnetthandel.no/cashback/floyd-trumf",
       "sasbonus": "50 poeng / 100kr",
-      "trumfbonus": "7,8 % (105.3 poeng / 100kr)"
+      "trumfbonus": "4,6 % (62.1 poeng / 100kr)"
     },
     {
       "domain": "follestad.no",
@@ -1313,7 +1313,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/gullfunn-1/01896312-dd43-7392-aab6-2b384ab082d1",
       "trumfurl": "https://trumfnetthandel.no/cashback/gullfunn-trumf",
       "sasbonus": "50 poeng / 100kr",
-      "trumfbonus": "9,3 % (125.6 poeng / 100kr)"
+      "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
     },
     {
       "domain": "guttelus.no",
@@ -2024,7 +2024,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/lyko-trumf",
       "sasbonus": "",
-      "trumfbonus": "7 % (94.5 poeng / 100kr)"
+      "trumfbonus": "3,9 % (52.6 poeng / 100kr)"
     },
     {
       "domain": "lyrdesign.no",
@@ -2582,7 +2582,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/polarnopyret/0189630a-4f00-71b4-b13a-6a93082439a9",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfpolarn-o-pyretno",
       "sasbonus": "50 poeng / 100kr",
-      "trumfbonus": "9,3 % (125.6 poeng / 100kr)"
+      "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
     },
     {
       "domain": "primevideo.com",
