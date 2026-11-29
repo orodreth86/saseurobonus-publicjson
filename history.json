@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-11-29",
-      "sourceAt": "2026-11-29T01:11:42.135Z",
+      "sourceAt": "2026-11-29T13:13:21.773Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -1648,7 +1648,7 @@
           "domain": "kayani.no",
           "name": "Kayani",
           "flight": "",
-          "trumf": "10,1 % (136.3 poeng / 100kr)",
+          "trumf": "10,1% (136.3 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/kayani-trumf"
         },
@@ -3268,7 +3268,7 @@
           "domain": "tirendo.no",
           "name": "Tirendo",
           "flight": "25 poeng / 100kr",
-          "trumf": "3,1 % (41.9 poeng / 100kr)",
+          "trumf": "3,1% (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/tirendo/01896308-e17a-7082-8889-9601fc9f7211",
           "trumfURL": "https://trumfnetthandel.no/cashback/tirendo-trumf"
         },
@@ -7489,8 +7489,8 @@
       "date": "2026-11-29",
       "comparedWith": "2026-11-28",
       "baseline": false,
-      "sourceAt": "2026-11-29T01:11:42.135Z",
-      "publishedAt": "2026-11-29T01:40:38.461Z",
+      "sourceAt": "2026-11-29T13:13:21.773Z",
+      "publishedAt": "2026-11-29T13:48:28.235Z",
       "shopCount": 415,
       "added": [],
       "removed": [],
