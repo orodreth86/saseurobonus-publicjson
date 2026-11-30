@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:56:16.130Z",
+  "generated_at": "2026-11-30T21:14:12.271Z",
   "shops": [
     {
       "domain": "",
@@ -277,7 +277,7 @@
       "name": "Babyshop",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/babyshop/01896307-b0ac-716a-a2a0-24f68a8b28a5",
       "trumfurl": "",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -538,7 +538,7 @@
       "name": "Bubbleroom",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/bubbleroom/01896309-b8ae-7129-9039-516c2dbedf13",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfbubbleroom",
-      "sasbonus": "15 poeng / 100kr",
+      "sasbonus": "30 poeng / 100kr",
       "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
     },
     {
@@ -1267,7 +1267,7 @@
       "name": "GLOWiD",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/glowid/019fcd29-9ce6-7071-9fba-2e9c939d55fb",
       "trumfurl": "https://trumfnetthandel.no/cashback/glowid-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "100 poeng / 100kr",
       "trumfbonus": "7,8 % (105.3 poeng / 100kr)"
     },
     {
@@ -1654,7 +1654,7 @@
       "name": "J. Lindeberg",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/j-lindeberg/019363db-290f-7080-8385-8759d1562ff1",
       "trumfurl": "https://trumfnetthandel.no/cashback/jlindeberg-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": "4,6 % (62.1 poeng / 100kr)"
     },
     {
@@ -2050,7 +2050,7 @@
       "name": "Makeup Mekka",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/makeup-mekka/0197a72c-6e7d-7200-b949-a127880137d2",
       "trumfurl": "https://trumfnetthandel.no/cashback/makeup-mekka-trumf",
-      "sasbonus": "75 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
     },
     {
@@ -2320,7 +2320,7 @@
       "name": "Oakley",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/oakley/019d0b3a-53d6-73e2-9bb6-1136e90eaa28",
       "trumfurl": "https://trumfnetthandel.no/cashback/oakley-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
     },
     {
