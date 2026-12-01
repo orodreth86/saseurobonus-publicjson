@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:14:12.271Z",
+  "generated_at": "2026-12-01T15:52:08.863Z",
   "shops": [
     {
       "domain": "",
@@ -232,7 +232,7 @@
       "name": "Autodude",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/autodude/018f57d7-5ba2-735f-97f3-c511b00c38bb",
       "trumfurl": "https://trumfnetthandel.no/cashback/autodude-trumf",
-      "sasbonus": "75 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "7,8 % (105.3 poeng / 100kr)"
     },
     {
@@ -386,7 +386,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/beauty-mall",
       "sasbonus": "",
-      "trumfbonus": "9,3 % (125.6 poeng / 100kr)"
+      "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
     },
     {
       "domain": "beckmann.no",
@@ -448,7 +448,7 @@
       "name": "Björn Borg",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/bjorn-borg/01896308-503c-73a5-9ec8-382fd13dc580",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfbj%C3%B6rn-borg",
-      "sasbonus": "100 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "7 % (94.5 poeng / 100kr)"
     },
     {
@@ -475,7 +475,7 @@
       "name": "Bodystore",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/bodystore.com/01896307-a48e-7282-a8f3-2508750f0b14",
       "trumfurl": "https://trumfnetthandel.no/cashback/bodystore-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "Opptil 9,3 % (125.6 poeng / 100kr)"
     },
     {
@@ -520,8 +520,8 @@
       "name": "Bosch Home",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/bosch-home/018e3827-6f29-71e6-beae-2be3af85c068",
       "trumfurl": "https://trumfnetthandel.no/cashback/bosch-trumf1",
-      "sasbonus": "100 poeng / 100kr",
-      "trumfbonus": "11,7 % (157.9 poeng / 100kr)"
+      "sasbonus": "25 poeng / 100kr",
+      "trumfbonus": "9,3 % (125.6 poeng / 100kr)"
     },
     {
       "domain": "brilleland.no",
@@ -610,7 +610,7 @@
       "name": "Christiania Glassmagasin",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/christiania-glasmagasin/01896309-850a-71db-86b3-69229f093274",
       "trumfurl": "https://trumfnetthandel.no/cashback/christiania-glasmagasintrumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "7,8 % (105.3 poeng / 100kr)"
     },
     {
@@ -647,7 +647,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/comforth-scandinavia/01896312-2b46-7190-8308-27d42e9778ca",
       "trumfurl": "https://trumfnetthandel.no/cashback/comforth-scandinavia-trumf",
       "sasbonus": "50 poeng / 100kr",
-      "trumfbonus": "17,1 % (230.9 poeng / 100kr)"
+      "trumfbonus": "15,6 % (210.6 poeng / 100kr)"
     },
     {
       "domain": "cos.no",
@@ -899,7 +899,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/ellos",
       "sasbonus": "",
-      "trumfbonus": "9,3 % (125.6 poeng / 100kr)"
+      "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
     },
     {
       "domain": "ellos.no",
@@ -907,7 +907,7 @@
       "name": "Ellos",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/ellos-3/0189630a-d108-712a-8856-644fdd60eedb",
       "trumfurl": "",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -1024,7 +1024,7 @@
       "name": "ExpressVPN",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/expressvpn/01a18c1f-d202-7305-88b0-0e4bcb96725c",
       "trumfurl": "",
-      "sasbonus": "300 poeng / 100kr",
+      "sasbonus": "100 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -1033,7 +1033,7 @@
       "name": "Fabel",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/fabel/0189630f-ef16-7364-aef4-32a7e20009b8",
       "trumfurl": "https://trumfnetthandel.no/cashback/fabel-trumf",
-      "sasbonus": "500 poeng",
+      "sasbonus": "250 poeng",
       "trumfbonus": "35 kr (472.5 poeng)"
     },
     {
@@ -1105,7 +1105,7 @@
       "name": "Floyd",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/floyd/01a06151-88c0-71f9-b828-a3dee7388d69",
       "trumfurl": "https://trumfnetthandel.no/cashback/floyd-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "4,6 % (62.1 poeng / 100kr)"
     },
     {
@@ -1132,7 +1132,7 @@
       "name": "Football Travel",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/football-travel/0193b5ff-d29e-718e-bc43-02f2e0de6732",
       "trumfurl": "",
-      "sasbonus": "30 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -1186,7 +1186,7 @@
       "name": "Framsport",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/framsport/019df344-65af-7038-85ad-f58532b5b50a",
       "trumfurl": "https://trumfnetthandel.no/cashback/framsport-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "7,8 % (105.3 poeng / 100kr)"
     },
     {
@@ -1312,7 +1312,7 @@
       "name": "Gullfunn",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/gullfunn-1/01896312-dd43-7392-aab6-2b384ab082d1",
       "trumfurl": "https://trumfnetthandel.no/cashback/gullfunn-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
     },
     {
@@ -1330,7 +1330,7 @@
       "name": "Gymgrossisten",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/gymgrossisten/01896307-c0a0-73c3-bb34-1854292ab161",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfgymgrossisten",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "Opptil 4,6 % (62.1 poeng / 100kr)"
     },
     {
@@ -1483,7 +1483,7 @@
       "name": "Hulténs",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/hultens/0189630a-c6f7-7291-8c71-3010f6b9bab2",
       "trumfurl": "https://trumfnetthandel.no/cashback/hultens-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
     },
     {
@@ -1555,7 +1555,7 @@
       "name": "InkClub",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/inkclub/01896308-9acc-7096-9b2a-e74389673a4b",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfinkclub-no",
-      "sasbonus": "100 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": "11,7 % (157.9 poeng / 100kr)"
     },
     {
@@ -1591,7 +1591,7 @@
       "name": "Interoptik",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/interoptik/018abc11-d5a3-703e-9a0c-6abafb58d5f7",
       "trumfurl": "https://trumfnetthandel.no/cashback/interoptik-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "4,6 % (62.1 poeng / 100kr)"
     },
     {
@@ -1771,7 +1771,7 @@
       "name": "Kjell & Company",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/kjell-co-no/0189630d-b8f2-71cc-9d1f-3070ccc4c33a",
       "trumfurl": "https://trumfnetthandel.no/cashback/kjell-and-co-trumf",
-      "sasbonus": "30 poeng / 100kr",
+      "sasbonus": "10 poeng / 100kr",
       "trumfbonus": "4,6 % (62.1 poeng / 100kr)"
     },
     {
@@ -1798,8 +1798,8 @@
       "name": "Kost1",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/kost1/019f374b-74f0-73aa-82f5-e11c748d36c2",
       "trumfurl": "https://trumfnetthandel.no/cashback/kost1-trumf",
-      "sasbonus": "50 poeng / 100kr",
-      "trumfbonus": "7,8 % (105.3 poeng / 100kr)"
+      "sasbonus": "25 poeng / 100kr",
+      "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
     },
     {
       "domain": "kouture.no",
@@ -1852,7 +1852,7 @@
       "name": "LEGO",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/lego/01896310-5de4-71af-9cfa-190c9eebec97",
       "trumfurl": "https://trumfnetthandel.no/cashback/lego-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "2,3 % (31.0 poeng / 100kr)"
     },
     {
@@ -1933,7 +1933,7 @@
       "name": "L'Occitane",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/loccitane/019600e6-28a1-717b-aa0b-efdf752d8702",
       "trumfurl": "",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "75 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -2104,7 +2104,7 @@
       "name": "Miinto",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/miinto/01896308-a975-7164-aa9c-41b2ec9d89e2",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfsmiinto",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "10,1 % (136.3 poeng / 100kr)"
     },
     {
@@ -2204,7 +2204,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/new-balance/018ec799-772e-72ea-9d9f-2eaba3974874",
       "trumfurl": "https://trumfnetthandel.no/cashback/new-balance-trumf",
       "sasbonus": "25 poeng / 100kr",
-      "trumfbonus": "15,6 % (210.6 poeng / 100kr)"
+      "trumfbonus": "9,3 % (125.6 poeng / 100kr)"
     },
     {
       "domain": "newchic.com",
@@ -2303,7 +2303,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/loccitane-trumf",
       "sasbonus": "",
-      "trumfbonus": "8,5 % (114.8 poeng / 100kr)"
+      "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
     },
     {
       "domain": "no.match.com",
@@ -2401,7 +2401,7 @@
       "name": "NordVPN",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/nordvpn/0189630e-2ae5-7184-adab-1a84e70c6254",
       "trumfurl": "",
-      "sasbonus": "100 poeng / 100kr",
+      "sasbonus": "300 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -2572,7 +2572,7 @@
       "name": "PlussMobil",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/plussmobil/01896310-a654-73e1-a4f7-591156fc522f",
       "trumfurl": "",
-      "sasbonus": "4000 poeng",
+      "sasbonus": "1000 poeng",
       "trumfbonus": ""
     },
     {
@@ -2671,7 +2671,7 @@
       "name": "Ray-Ban",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/ray-ban/0189630e-5109-73dc-8c40-0ed3b9264c9c",
       "trumfurl": "",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -2689,7 +2689,7 @@
       "name": "Revolution Race",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/revolution-race/019a5e2b-866b-702d-b295-e28101b5ba41",
       "trumfurl": "",
-      "sasbonus": "75 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -2761,7 +2761,7 @@
       "name": "SAMSUNG",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/samsung/018f3367-2401-704c-900c-526d7eecfc51",
       "trumfurl": "",
-      "sasbonus": "30 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -2771,7 +2771,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/scandic-hotels-trumf",
       "sasbonus": "",
-      "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
+      "trumfbonus": "3,1 % (41.9 poeng / 100kr)"
     },
     {
       "domain": "se.lastminute.com",
@@ -2905,7 +2905,7 @@
       "name": "Siemens Home",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/siemens/0199c3f9-87a4-73df-9412-b69270133dab",
       "trumfurl": "https://trumfnetthandel.no/cashback/siemens-trumf",
-      "sasbonus": "100 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "14 % (189.0 poeng / 100kr)"
     },
     {
@@ -2941,7 +2941,7 @@
       "name": "Skinome",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/skinome/019f4b3f-c264-712d-b3c2-63e1ad0270f2",
       "trumfurl": "",
-      "sasbonus": "75 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -2968,7 +2968,7 @@
       "name": "Skruvat",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/skruvat/01896309-8695-729b-af3d-7858d358e60a",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfskruvat",
-      "sasbonus": "30 poeng / 100kr",
+      "sasbonus": "10 poeng / 100kr",
       "trumfbonus": "Opptil 7 % (94.5 poeng / 100kr)"
     },
     {
@@ -3229,7 +3229,7 @@
       "name": "Strim",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/strim/018abc11-7a28-71e0-bc8a-9e9617c71d80",
       "trumfurl": "https://trumfnetthandel.no/cashback/strim-trumf",
-      "sasbonus": "1500 poeng",
+      "sasbonus": "500 poeng",
       "trumfbonus": "Opptil 270 kr (3645.0 poeng)"
     },
     {
@@ -3265,7 +3265,7 @@
       "name": "SWIMS",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/swims/01932555-abce-7312-9a6d-1a06f2713634",
       "trumfurl": "",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -3328,8 +3328,8 @@
       "name": "Timarco",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/timarco/01896308-7f87-71ee-b3bc-53cb7efe268f",
       "trumfurl": "https://trumfnetthandel.no/cashback/timarcotrumf",
-      "sasbonus": "75 poeng / 100kr",
-      "trumfbonus": "8,5 % (114.8 poeng / 100kr)"
+      "sasbonus": "25 poeng / 100kr",
+      "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
     },
     {
       "domain": "tirendo.no",
@@ -3472,7 +3472,7 @@
       "name": "Vakre Vene",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/vakre-vene/019be5ba-a3a8-7123-9165-fc4aa24f2604",
       "trumfurl": "https://trumfnetthandel.no/cashback/vakre-vene-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
     },
     {
@@ -3544,7 +3544,7 @@
       "name": "Vinlagringskompaniet",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/vinlagringskompaniet/018abc11-d276-70ea-b149-50ae4e0bd6bb",
       "trumfurl": "",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": ""
     },
     {
