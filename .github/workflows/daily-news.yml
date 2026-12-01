@@ -66,11 +66,43 @@ jobs:
           fi
           HISTORY_COMMIT="$(git commit-tree "$HISTORY_TREE" "${PARENT_ARGS[@]}" -m 'chore: daily bonus news snapshot')"
           git push origin "$HISTORY_COMMIT:refs/heads/daily-news-history"
+          
       - name: Upload site
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
           name: github-pages
+
+      - name: Wait for Pages artifact to become discoverable
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          for attempt in {1..13}; do
+            COUNT="$(gh api \
+              "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=github-pages" \
+              --jq '.total_count')"
+
+            if [[ "$COUNT" == "1" ]]; then
+              echo "Pages artifact is discoverable."
+              exit 0
+            fi
+
+            if [[ "$COUNT" != "0" ]]; then
+              echo "::error::Expected one github-pages artifact, found ${COUNT}."
+              exit 1
+            fi
+
+            if [[ "$attempt" -lt 13 ]]; then
+              echo "Artifact not listed yet (${attempt}/13); retrying in 10 seconds."
+              sleep 10
+            fi
+          done
+
+          echo "::error::Pages artifact remained undiscoverable for two minutes."
+          exit 1
 
       - name: Deploy site
         id: deployment
