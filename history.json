@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-02",
-      "sourceAt": "2026-12-01T15:52:08.863Z",
+      "sourceAt": "2026-12-02T13:47:50.205Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -100,7 +100,7 @@
           "domain": "apple.com",
           "name": "Apple",
           "flight": "",
-          "trumf": "5 % (67.5 poeng / 100kr)",
+          "trumf": "2,7 % (36.5 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/trumfapple-store"
         },
@@ -108,7 +108,7 @@
           "key": "domain:aretrotale.com",
           "domain": "aretrotale.com",
           "name": "A Retro Tale",
-          "flight": "30 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/a-retro-tale/019716f7-b841-708c-94f7-aa0db57db557",
           "trumfURL": ""
@@ -513,7 +513,7 @@
           "key": "domain:cdon.no",
           "domain": "cdon.no",
           "name": "CDON.COM",
-          "flight": "200 poeng",
+          "flight": "100 poeng",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/cdon.com/01896307-9887-73f5-9de4-b4d03486a38e",
           "trumfURL": ""
@@ -585,7 +585,7 @@
           "key": "domain:cos.no",
           "domain": "cos.no",
           "name": "COS",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/cos/0189630e-0bd3-72c2-a84d-9bc1f40f4a70",
           "trumfURL": ""
@@ -603,7 +603,7 @@
           "key": "domain:csmegastore.no",
           "domain": "csmegastore.no",
           "name": "CS Megastore",
-          "flight": "20 poeng / 100kr",
+          "flight": "10 poeng / 100kr",
           "trumf": "1,5 % (20.3 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/computersalg/0189630e-21d9-70b4-9f7a-92a6704964ac",
           "trumfURL": "https://trumfnetthandel.no/cashback/cs-megastore-trumf"
@@ -622,7 +622,7 @@
           "domain": "danielwellington.com",
           "name": "Daniel Wellington",
           "flight": "50 poeng / 100kr",
-          "trumf": "12,4 % (167.4 poeng / 100kr)",
+          "trumf": "12,4% (167.4 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/daniel-wellington/01896308-a32a-7301-8110-e1b4a6023301",
           "trumfURL": "https://trumfnetthandel.no/cashback/daniel-wellington-trumf"
         },
@@ -1153,7 +1153,7 @@
           "domain": "g-star.com",
           "name": "G-Star",
           "flight": "25 poeng / 100kr",
-          "trumf": "Opptil 6,2 % (83.7 poeng / 100kr)",
+          "trumf": "7,8 % (105.3 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/g-star/018ce8ef-9005-73b2-9eab-aa62d65c537a",
           "trumfURL": "https://trumfnetthandel.no/cashback/g-star-raw-trumf"
         },
@@ -1215,7 +1215,7 @@
           "key": "domain:gonordiccruiseline.no",
           "domain": "gonordiccruiseline.no",
           "name": "Go Nordic Cruiseline",
-          "flight": "30 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "3,7 % (50.0 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/go-nordic-cruiseline/019ea65a-1842-727b-9ed2-0e4088e7259b",
           "trumfURL": "https://trumfnetthandel.no/cashback/go-nordic-cruiseline-trumf"
@@ -1548,7 +1548,7 @@
           "key": "domain:irobot.no",
           "domain": "irobot.no",
           "name": "iRobot",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/irobot/01a13f7b-f1a0-7345-8750-1411c32e7f85",
           "trumfURL": ""
@@ -2124,7 +2124,7 @@
           "key": "domain:nespresso.com",
           "domain": "nespresso.com",
           "name": "Nespresso",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/nespresso/0199c347-a9d7-725b-9687-0cb0917347ce",
           "trumfURL": ""
@@ -2340,7 +2340,7 @@
           "key": "domain:norli.no",
           "domain": "norli.no",
           "name": "Norli",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/norli/0189630a-a084-73fb-a865-8fda2d897a29",
           "trumfURL": ""
@@ -2592,7 +2592,7 @@
           "key": "domain:rains.com",
           "domain": "rains.com",
           "name": "Rains",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/rains/0189630e-e559-73fb-8554-d9a161d6ff4e",
           "trumfURL": ""
@@ -3123,7 +3123,7 @@
           "key": "domain:storytel.com",
           "domain": "storytel.com",
           "name": "Storytel",
-          "flight": "500 poeng",
+          "flight": "250 poeng",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/storytel-no/0189630c-97b2-70fc-b190-002eaed90291",
           "trumfURL": ""
@@ -3438,7 +3438,7 @@
           "key": "domain:viator.com",
           "domain": "viator.com",
           "name": "Viator",
-          "flight": "30 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/viator/0189630e-3cfe-7166-9125-0e412743ab2c",
           "trumfURL": ""
@@ -3537,7 +3537,7 @@
           "key": "domain:vybuss.no",
           "domain": "vybuss.no",
           "name": "Vy Buss",
-          "flight": "30 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "2,7 % (36.5 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/vy-buss/01896311-ed1e-72a2-b624-0b81184ec29e",
           "trumfURL": "https://trumfnetthandel.no/cashback/vy-trumf"
@@ -3654,7 +3654,7 @@
           "key": "domain:zoo.no",
           "domain": "zoo.no",
           "name": "ZOO.no",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "Opptil 6,2 % (83.7 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/zoo.se-1/01896312-b5e6-7274-8e4a-7eb11e4ab5a9",
           "trumfURL": "https://trumfnetthandel.no/cashback/zoo-trumfs"
@@ -3663,7 +3663,7 @@
           "key": "domain:zooplus.no",
           "domain": "zooplus.no",
           "name": "Zooplus",
-          "flight": "30 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "Opptil 6,2 % (83.7 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/zooplus/01896311-78a2-734c-aec3-9f2c9fdb7339",
           "trumfURL": "https://trumfnetthandel.no/cashback/zooplus"
@@ -3690,7 +3690,7 @@
           "key": "flight:0198add9-2376-7149-8893-70d89ef702a6",
           "domain": "",
           "name": "By Malene Birger",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/by-malene-birger/0198add9-2376-7149-8893-70d89ef702a6",
           "trumfURL": ""
@@ -3726,7 +3726,7 @@
           "key": "flight:01a1f83b-064e-7df7-9758-4fd5765db269",
           "domain": "",
           "name": "Kremmerhuset",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kremmerhuset/01a1f83b-064e-7df7-9758-4fd5765db269",
           "trumfURL": ""
@@ -7489,12 +7489,46 @@
       "date": "2026-12-02",
       "comparedWith": "2026-12-01",
       "baseline": false,
-      "sourceAt": "2026-12-01T15:52:08.863Z",
-      "publishedAt": "2026-12-01T23:13:10.688Z",
+      "sourceAt": "2026-12-02T13:47:50.205Z",
+      "publishedAt": "2026-12-02T22:05:28.649Z",
       "shopCount": 415,
       "added": [],
       "removed": [],
       "changed": [
+        {
+          "key": "domain:aretrotale.com",
+          "domain": "aretrotale.com",
+          "name": "A Retro Tale",
+          "flight": "15 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/a-retro-tale/019716f7-b841-708c-94f7-aa0db57db557",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "30 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/a-retro-tale/019716f7-b841-708c-94f7-aa0db57db557"
+            }
+          ]
+        },
+        {
+          "key": "domain:apple.com",
+          "domain": "apple.com",
+          "name": "Apple",
+          "flight": "",
+          "trumf": "2,7 % (36.5 poeng / 100kr)",
+          "flightURL": "",
+          "trumfURL": "https://trumfnetthandel.no/cashback/trumfapple-store",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "5 % (67.5 poeng / 100kr)",
+              "after": "2,7 % (36.5 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/trumfapple-store"
+            }
+          ]
+        },
         {
           "key": "domain:autodude.no",
           "domain": "autodude.no",
@@ -7587,6 +7621,40 @@
           ]
         },
         {
+          "key": "flight:0198add9-2376-7149-8893-70d89ef702a6",
+          "domain": "",
+          "name": "By Malene Birger",
+          "flight": "25 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/by-malene-birger/0198add9-2376-7149-8893-70d89ef702a6",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/by-malene-birger/0198add9-2376-7149-8893-70d89ef702a6"
+            }
+          ]
+        },
+        {
+          "key": "domain:cdon.no",
+          "domain": "cdon.no",
+          "name": "CDON.COM",
+          "flight": "100 poeng",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/cdon.com/01896307-9887-73f5-9de4-b4d03486a38e",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "200 poeng",
+              "after": "100 poeng",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/cdon.com/01896307-9887-73f5-9de4-b4d03486a38e"
+            }
+          ]
+        },
+        {
           "key": "domain:cg.no",
           "domain": "cg.no",
           "name": "Christiania Glassmagasin",
@@ -7617,6 +7685,40 @@
               "before": "17,1 % (230.9 poeng / 100kr)",
               "after": "15,6 % (210.6 poeng / 100kr)",
               "url": "https://trumfnetthandel.no/cashback/comforth-scandinavia-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:cos.no",
+          "domain": "cos.no",
+          "name": "COS",
+          "flight": "25 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/cos/0189630e-0bd3-72c2-a84d-9bc1f40f4a70",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/cos/0189630e-0bd3-72c2-a84d-9bc1f40f4a70"
+            }
+          ]
+        },
+        {
+          "key": "domain:csmegastore.no",
+          "domain": "csmegastore.no",
+          "name": "CS Megastore",
+          "flight": "10 poeng / 100kr",
+          "trumf": "1,5 % (20.3 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/computersalg/0189630e-21d9-70b4-9f7a-92a6704964ac",
+          "trumfURL": "https://trumfnetthandel.no/cashback/cs-megastore-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "20 poeng / 100kr",
+              "after": "10 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/computersalg/0189630e-21d9-70b4-9f7a-92a6704964ac"
             }
           ]
         },
@@ -7740,6 +7842,40 @@
           ]
         },
         {
+          "key": "domain:g-star.com",
+          "domain": "g-star.com",
+          "name": "G-Star",
+          "flight": "25 poeng / 100kr",
+          "trumf": "7,8 % (105.3 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/g-star/018ce8ef-9005-73b2-9eab-aa62d65c537a",
+          "trumfURL": "https://trumfnetthandel.no/cashback/g-star-raw-trumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "Opptil 6,2 % (83.7 poeng / 100kr)",
+              "after": "7,8 % (105.3 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/g-star-raw-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:gonordiccruiseline.no",
+          "domain": "gonordiccruiseline.no",
+          "name": "Go Nordic Cruiseline",
+          "flight": "15 poeng / 100kr",
+          "trumf": "3,7 % (50.0 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/go-nordic-cruiseline/019ea65a-1842-727b-9ed2-0e4088e7259b",
+          "trumfURL": "https://trumfnetthandel.no/cashback/go-nordic-cruiseline-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "30 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/go-nordic-cruiseline/019ea65a-1842-727b-9ed2-0e4088e7259b"
+            }
+          ]
+        },
+        {
           "key": "domain:gullfunn.no",
           "domain": "gullfunn.no",
           "name": "Gullfunn",
@@ -7825,6 +7961,23 @@
           ]
         },
         {
+          "key": "domain:irobot.no",
+          "domain": "irobot.no",
+          "name": "iRobot",
+          "flight": "25 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/irobot/01a13f7b-f1a0-7345-8750-1411c32e7f85",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/irobot/01a13f7b-f1a0-7345-8750-1411c32e7f85"
+            }
+          ]
+        },
+        {
           "key": "domain:kjell.com",
           "domain": "kjell.com",
           "name": "Kjell & Company",
@@ -7861,6 +8014,23 @@
               "before": "7,8 % (105.3 poeng / 100kr)",
               "after": "6,2 % (83.7 poeng / 100kr)",
               "url": "https://trumfnetthandel.no/cashback/kost1-trumf"
+            }
+          ]
+        },
+        {
+          "key": "flight:01a1f83b-064e-7df7-9758-4fd5765db269",
+          "domain": "",
+          "name": "Kremmerhuset",
+          "flight": "25 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kremmerhuset/01a1f83b-064e-7df7-9758-4fd5765db269",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/kremmerhuset/01a1f83b-064e-7df7-9758-4fd5765db269"
             }
           ]
         },
@@ -7933,6 +8103,23 @@
           ]
         },
         {
+          "key": "domain:nespresso.com",
+          "domain": "nespresso.com",
+          "name": "Nespresso",
+          "flight": "25 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/nespresso/0199c347-a9d7-725b-9687-0cb0917347ce",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/nespresso/0199c347-a9d7-725b-9687-0cb0917347ce"
+            }
+          ]
+        },
+        {
           "key": "domain:newbalance.no",
           "domain": "newbalance.no",
           "name": "New Balance",
@@ -7967,6 +8154,23 @@
           ]
         },
         {
+          "key": "domain:norli.no",
+          "domain": "norli.no",
+          "name": "Norli",
+          "flight": "25 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/norli/0189630a-a084-73fb-a865-8fda2d897a29",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/norli/0189630a-a084-73fb-a865-8fda2d897a29"
+            }
+          ]
+        },
+        {
           "key": "domain:plussmobil.no",
           "domain": "plussmobil.no",
           "name": "PlussMobil",
@@ -7980,6 +8184,23 @@
               "before": "4000 poeng",
               "after": "1000 poeng",
               "url": "https://onlineshopping.flysas.com/nb-NO/butikker/plussmobil/01896310-a654-73e1-a4f7-591156fc522f"
+            }
+          ]
+        },
+        {
+          "key": "domain:rains.com",
+          "domain": "rains.com",
+          "name": "Rains",
+          "flight": "25 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/rains/0189630e-e559-73fb-8554-d9a161d6ff4e",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/rains/0189630e-e559-73fb-8554-d9a161d6ff4e"
             }
           ]
         },
@@ -8103,6 +8324,23 @@
           ]
         },
         {
+          "key": "domain:storytel.com",
+          "domain": "storytel.com",
+          "name": "Storytel",
+          "flight": "250 poeng",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/storytel-no/0189630c-97b2-70fc-b190-002eaed90291",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "500 poeng",
+              "after": "250 poeng",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/storytel-no/0189630c-97b2-70fc-b190-002eaed90291"
+            }
+          ]
+        },
+        {
           "key": "domain:strim.no",
           "domain": "strim.no",
           "name": "Strim",
@@ -8177,6 +8415,23 @@
           ]
         },
         {
+          "key": "domain:viator.com",
+          "domain": "viator.com",
+          "name": "Viator",
+          "flight": "15 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/viator/0189630e-3cfe-7166-9125-0e412743ab2c",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "30 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/viator/0189630e-3cfe-7166-9125-0e412743ab2c"
+            }
+          ]
+        },
+        {
           "key": "domain:vinlagringskompaniet.no",
           "domain": "vinlagringskompaniet.no",
           "name": "Vinlagringskompaniet",
@@ -8190,6 +8445,57 @@
               "before": "50 poeng / 100kr",
               "after": "15 poeng / 100kr",
               "url": "https://onlineshopping.flysas.com/nb-NO/butikker/vinlagringskompaniet/018abc11-d276-70ea-b149-50ae4e0bd6bb"
+            }
+          ]
+        },
+        {
+          "key": "domain:vybuss.no",
+          "domain": "vybuss.no",
+          "name": "Vy Buss",
+          "flight": "15 poeng / 100kr",
+          "trumf": "2,7 % (36.5 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/vy-buss/01896311-ed1e-72a2-b624-0b81184ec29e",
+          "trumfURL": "https://trumfnetthandel.no/cashback/vy-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "30 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/vy-buss/01896311-ed1e-72a2-b624-0b81184ec29e"
+            }
+          ]
+        },
+        {
+          "key": "domain:zoo.no",
+          "domain": "zoo.no",
+          "name": "ZOO.no",
+          "flight": "25 poeng / 100kr",
+          "trumf": "Opptil 6,2 % (83.7 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/zoo.se-1/01896312-b5e6-7274-8e4a-7eb11e4ab5a9",
+          "trumfURL": "https://trumfnetthandel.no/cashback/zoo-trumfs",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/zoo.se-1/01896312-b5e6-7274-8e4a-7eb11e4ab5a9"
+            }
+          ]
+        },
+        {
+          "key": "domain:zooplus.no",
+          "domain": "zooplus.no",
+          "name": "Zooplus",
+          "flight": "15 poeng / 100kr",
+          "trumf": "Opptil 6,2 % (83.7 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/zooplus/01896311-78a2-734c-aec3-9f2c9fdb7339",
+          "trumfURL": "https://trumfnetthandel.no/cashback/zooplus",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "30 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/zooplus/01896311-78a2-734c-aec3-9f2c9fdb7339"
             }
           ]
         }
