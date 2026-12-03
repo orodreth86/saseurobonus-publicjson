@@ -2,8 +2,8 @@ name: Daily bonus news and RSS
 
 on:
   schedule:
-    # Every 4 hours, at 45 minutes past the hour (UTC).
-    - cron: '45 */4 * * *'
+    # Every 6 hours, at 41 minutes past the hour (UTC).
+    - cron: '41 */6 * * *'
   workflow_dispatch:
 
 permissions:
