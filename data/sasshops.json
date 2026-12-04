@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:12:38.555Z",
+  "generated_at": "2026-12-04T20:41:01.743Z",
   "shops": [
     {
       "domain": "",
@@ -349,7 +349,7 @@
       "name": "Bakeren og Kokken",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/bagaren-och-kocken/01896309-7c76-7237-921c-5ddc4d54199c",
       "trumfurl": "https://trumfnetthandel.no/cashback/bakeren-og-kokken-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": "3,1 % (41.9 poeng / 100kr)"
     },
     {
@@ -880,7 +880,7 @@
       "name": "Elektroimportøren.no",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/elektroimportøren.no/0189630d-f2db-71f5-ba8d-da548207ca78",
       "trumfurl": "https://trumfnetthandel.no/cashback/elektroimportoren-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": "3,9 % (52.6 poeng / 100kr)"
     },
     {
@@ -1753,7 +1753,7 @@
       "name": "KitchenTime",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchentime/01896309-8d97-726b-baed-35342a0d0149",
       "trumfurl": "https://trumfnetthandel.no/cashback/kitchentimetrumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": "2,3 % (31.0 poeng / 100kr)"
     },
     {
@@ -1762,7 +1762,7 @@
       "name": "Kitch’n",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchn-norge/01896312-734c-72c1-9980-4a5923b4462d",
       "trumfurl": "https://trumfnetthandel.no/cashback/kitchn-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": "3,1 % (41.9 poeng / 100kr)"
     },
     {
@@ -2329,7 +2329,7 @@
       "name": "Readly",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/readly/019bc664-90ed-7386-a14b-4ee847a35168",
       "trumfurl": "",
-      "sasbonus": "250 poeng",
+      "sasbonus": "500 poeng",
       "trumfbonus": ""
     },
     {
@@ -2932,7 +2932,7 @@
       "name": "Skeidar",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/skeidar/019cd736-905a-7300-8d5d-ae68b2a4bb95",
       "trumfurl": "https://trumfnetthandel.no/cashback/skeidar-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": "3,1 % (41.9 poeng / 100kr)"
     },
     {
@@ -3103,7 +3103,7 @@
       "name": "Staypro",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/staypro/0189630c-f505-7383-a3ca-f070bfb00deb",
       "trumfurl": "https://trumfnetthandel.no/cashback/staypro-trumf",
-      "sasbonus": "20 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": "2,3 % (31.0 poeng / 100kr)"
     },
     {
