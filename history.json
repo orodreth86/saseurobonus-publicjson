@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-04",
-      "sourceAt": "2026-12-03T18:01:40.620Z",
+      "sourceAt": "2026-12-04T20:41:01.743Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -279,7 +279,7 @@
           "key": "domain:bakerenogkokken.no",
           "domain": "bakerenogkokken.no",
           "name": "Bakeren og Kokken",
-          "flight": "25 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "3,1 % (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/bagaren-och-kocken/01896309-7c76-7237-921c-5ddc4d54199c",
           "trumfURL": "https://trumfnetthandel.no/cashback/bakeren-og-kokken-trumf"
@@ -541,7 +541,7 @@
           "domain": "cg.no",
           "name": "Christiania Glassmagasin",
           "flight": "25 poeng / 100kr",
-          "trumf": "7,8 % (105.3 poeng / 100kr)",
+          "trumf": "4,6 % (62.1 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/christiania-glasmagasin/01896309-850a-71db-86b3-69229f093274",
           "trumfURL": "https://trumfnetthandel.no/cashback/christiania-glasmagasintrumf"
         },
@@ -757,7 +757,7 @@
           "domain": "dyson.no",
           "name": "Dyson",
           "flight": "30 poeng / 100kr",
-          "trumf": "6,2 % (83.7 poeng / 100kr)",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399",
           "trumfURL": "https://trumfnetthandel.no/cashback/dyson-trumf"
         },
@@ -810,7 +810,7 @@
           "key": "domain:elektroimportoren.no",
           "domain": "elektroimportoren.no",
           "name": "Elektroimportøren.no",
-          "flight": "25 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "3,9 % (52.6 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/elektroimport%C3%B8ren.no/0189630d-f2db-71f5-ba8d-da548207ca78",
           "trumfURL": "https://trumfnetthandel.no/cashback/elektroimportoren-trumf"
@@ -1117,7 +1117,7 @@
           "domain": "framsport.no",
           "name": "Framsport",
           "flight": "25 poeng / 100kr",
-          "trumf": "7,8 % (105.3 poeng / 100kr)",
+          "trumf": "4,6 % (62.1 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/framsport/019df344-65af-7038-85ad-f58532b5b50a",
           "trumfURL": "https://trumfnetthandel.no/cashback/framsport-trumf"
         },
@@ -1180,7 +1180,7 @@
           "domain": "getyourguide.com",
           "name": "GetYourGuide",
           "flight": "",
-          "trumf": "9,3 % (125.6 poeng / 100kr)",
+          "trumf": "6,2 % (83.7 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/getyourguide-trumf"
         },
@@ -1378,7 +1378,7 @@
           "domain": "home-appliances.philips",
           "name": "Philips Home Appliances",
           "flight": "",
-          "trumf": "6,2 % (83.7 poeng / 100kr)",
+          "trumf": "2,3 % (31.0 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/philips-home-applicances-trumf"
         },
@@ -1683,7 +1683,7 @@
           "key": "domain:kitchentime.no",
           "domain": "kitchentime.no",
           "name": "KitchenTime",
-          "flight": "25 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "2,3 % (31.0 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchentime/01896309-8d97-726b-baed-35342a0d0149",
           "trumfURL": "https://trumfnetthandel.no/cashback/kitchentimetrumf"
@@ -1692,7 +1692,7 @@
           "key": "domain:kitchn.no",
           "domain": "kitchn.no",
           "name": "Kitch’n",
-          "flight": "25 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "3,1 % (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchn-norge/01896312-734c-72c1-9980-4a5923b4462d",
           "trumfURL": "https://trumfnetthandel.no/cashback/kitchn-trumf"
@@ -1702,7 +1702,7 @@
           "domain": "kjell.com",
           "name": "Kjell & Company",
           "flight": "10 poeng / 100kr",
-          "trumf": "4,6 % (62.1 poeng / 100kr)",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kjell-co-no/0189630d-b8f2-71cc-9d1f-3070ccc4c33a",
           "trumfURL": "https://trumfnetthandel.no/cashback/kjell-and-co-trumf"
         },
@@ -2259,7 +2259,7 @@
           "key": "domain:no.readly.com",
           "domain": "no.readly.com",
           "name": "Readly",
-          "flight": "250 poeng",
+          "flight": "500 poeng",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/readly/019bc664-90ed-7386-a14b-4ee847a35168",
           "trumfURL": ""
@@ -2467,7 +2467,7 @@
           "domain": "philips-hue.com",
           "name": "Philips Hue",
           "flight": "25 poeng / 100kr",
-          "trumf": "9,3 % (125.6 poeng / 100kr)",
+          "trumf": "5,4 % (72.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/philips-hue/018ee1d2-896a-729f-932c-e9664dc0c907",
           "trumfURL": "https://trumfnetthandel.no/cashback/philips-hue-trumf"
         },
@@ -2584,7 +2584,7 @@
           "domain": "radissonhotels.com",
           "name": "Radisson Hotels",
           "flight": "",
-          "trumf": "7,8 % (105.3 poeng / 100kr)",
+          "trumf": "6,2 % (83.7 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/trumfradissonhotels"
         },
@@ -2836,7 +2836,7 @@
           "domain": "siemens-home.bsh-group.com",
           "name": "Siemens Home",
           "flight": "25 poeng / 100kr",
-          "trumf": "14 % (189.0 poeng / 100kr)",
+          "trumf": "9,3 % (125.6 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/siemens/0199c3f9-87a4-73df-9412-b69270133dab",
           "trumfURL": "https://trumfnetthandel.no/cashback/siemens-trumf"
         },
@@ -2862,8 +2862,8 @@
           "key": "domain:skeidar.no",
           "domain": "skeidar.no",
           "name": "Skeidar",
-          "flight": "25 poeng / 100kr",
-          "trumf": "3,9 % (52.6 poeng / 100kr)",
+          "flight": "15 poeng / 100kr",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/skeidar/019cd736-905a-7300-8d5d-ae68b2a4bb95",
           "trumfURL": "https://trumfnetthandel.no/cashback/skeidar-trumf"
         },
@@ -3033,7 +3033,7 @@
           "key": "domain:staypro.no",
           "domain": "staypro.no",
           "name": "Staypro",
-          "flight": "20 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "2,3 % (31.0 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/staypro/0189630c-f505-7383-a3ca-f070bfb00deb",
           "trumfURL": "https://trumfnetthandel.no/cashback/staypro-trumf"
@@ -7489,12 +7489,46 @@
       "date": "2026-12-04",
       "comparedWith": "2026-12-03",
       "baseline": false,
-      "sourceAt": "2026-12-03T18:01:40.620Z",
-      "publishedAt": "2026-12-04T09:49:41.852Z",
+      "sourceAt": "2026-12-04T20:41:01.743Z",
+      "publishedAt": "2026-12-04T21:11:45.988Z",
       "shopCount": 415,
       "added": [],
       "removed": [],
       "changed": [
+        {
+          "key": "domain:bakerenogkokken.no",
+          "domain": "bakerenogkokken.no",
+          "name": "Bakeren og Kokken",
+          "flight": "15 poeng / 100kr",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/bagaren-och-kocken/01896309-7c76-7237-921c-5ddc4d54199c",
+          "trumfURL": "https://trumfnetthandel.no/cashback/bakeren-og-kokken-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "25 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/bagaren-och-kocken/01896309-7c76-7237-921c-5ddc4d54199c"
+            }
+          ]
+        },
+        {
+          "key": "domain:cg.no",
+          "domain": "cg.no",
+          "name": "Christiania Glassmagasin",
+          "flight": "25 poeng / 100kr",
+          "trumf": "4,6 % (62.1 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/christiania-glasmagasin/01896309-850a-71db-86b3-69229f093274",
+          "trumfURL": "https://trumfnetthandel.no/cashback/christiania-glasmagasintrumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "7,8 % (105.3 poeng / 100kr)",
+              "after": "4,6 % (62.1 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/christiania-glasmagasintrumf"
+            }
+          ]
+        },
         {
           "key": "domain:csmegastore.no",
           "domain": "csmegastore.no",
@@ -7513,6 +7547,74 @@
           ]
         },
         {
+          "key": "domain:dyson.no",
+          "domain": "dyson.no",
+          "name": "Dyson",
+          "flight": "30 poeng / 100kr",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399",
+          "trumfURL": "https://trumfnetthandel.no/cashback/dyson-trumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "6,2 % (83.7 poeng / 100kr)",
+              "after": "3,1 % (41.9 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/dyson-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:elektroimportoren.no",
+          "domain": "elektroimportoren.no",
+          "name": "Elektroimportøren.no",
+          "flight": "15 poeng / 100kr",
+          "trumf": "3,9 % (52.6 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/elektroimport%C3%B8ren.no/0189630d-f2db-71f5-ba8d-da548207ca78",
+          "trumfURL": "https://trumfnetthandel.no/cashback/elektroimportoren-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "25 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/elektroimport%C3%B8ren.no/0189630d-f2db-71f5-ba8d-da548207ca78"
+            }
+          ]
+        },
+        {
+          "key": "domain:framsport.no",
+          "domain": "framsport.no",
+          "name": "Framsport",
+          "flight": "25 poeng / 100kr",
+          "trumf": "4,6 % (62.1 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/framsport/019df344-65af-7038-85ad-f58532b5b50a",
+          "trumfURL": "https://trumfnetthandel.no/cashback/framsport-trumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "7,8 % (105.3 poeng / 100kr)",
+              "after": "4,6 % (62.1 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/framsport-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:getyourguide.com",
+          "domain": "getyourguide.com",
+          "name": "GetYourGuide",
+          "flight": "",
+          "trumf": "6,2 % (83.7 poeng / 100kr)",
+          "flightURL": "",
+          "trumfURL": "https://trumfnetthandel.no/cashback/getyourguide-trumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "9,3 % (125.6 poeng / 100kr)",
+              "after": "6,2 % (83.7 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/getyourguide-trumf"
+            }
+          ]
+        },
+        {
           "key": "domain:junkyard.com",
           "domain": "junkyard.com",
           "name": "Junkyard",
@@ -7526,6 +7628,182 @@
               "before": "Opptil 6,2 % (83.7 poeng / 100kr)",
               "after": "Opptil 4,6 % (62.1 poeng / 100kr)",
               "url": "https://trumfnetthandel.no/cashback/junkyard-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:kitchn.no",
+          "domain": "kitchn.no",
+          "name": "Kitch’n",
+          "flight": "15 poeng / 100kr",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchn-norge/01896312-734c-72c1-9980-4a5923b4462d",
+          "trumfURL": "https://trumfnetthandel.no/cashback/kitchn-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "25 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchn-norge/01896312-734c-72c1-9980-4a5923b4462d"
+            }
+          ]
+        },
+        {
+          "key": "domain:kitchentime.no",
+          "domain": "kitchentime.no",
+          "name": "KitchenTime",
+          "flight": "15 poeng / 100kr",
+          "trumf": "2,3 % (31.0 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchentime/01896309-8d97-726b-baed-35342a0d0149",
+          "trumfURL": "https://trumfnetthandel.no/cashback/kitchentimetrumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "25 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchentime/01896309-8d97-726b-baed-35342a0d0149"
+            }
+          ]
+        },
+        {
+          "key": "domain:kjell.com",
+          "domain": "kjell.com",
+          "name": "Kjell & Company",
+          "flight": "10 poeng / 100kr",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kjell-co-no/0189630d-b8f2-71cc-9d1f-3070ccc4c33a",
+          "trumfURL": "https://trumfnetthandel.no/cashback/kjell-and-co-trumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "4,6 % (62.1 poeng / 100kr)",
+              "after": "3,1 % (41.9 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/kjell-and-co-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:home-appliances.philips",
+          "domain": "home-appliances.philips",
+          "name": "Philips Home Appliances",
+          "flight": "",
+          "trumf": "2,3 % (31.0 poeng / 100kr)",
+          "flightURL": "",
+          "trumfURL": "https://trumfnetthandel.no/cashback/philips-home-applicances-trumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "6,2 % (83.7 poeng / 100kr)",
+              "after": "2,3 % (31.0 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/philips-home-applicances-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:philips-hue.com",
+          "domain": "philips-hue.com",
+          "name": "Philips Hue",
+          "flight": "25 poeng / 100kr",
+          "trumf": "5,4 % (72.9 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/philips-hue/018ee1d2-896a-729f-932c-e9664dc0c907",
+          "trumfURL": "https://trumfnetthandel.no/cashback/philips-hue-trumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "9,3 % (125.6 poeng / 100kr)",
+              "after": "5,4 % (72.9 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/philips-hue-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:radissonhotels.com",
+          "domain": "radissonhotels.com",
+          "name": "Radisson Hotels",
+          "flight": "",
+          "trumf": "6,2 % (83.7 poeng / 100kr)",
+          "flightURL": "",
+          "trumfURL": "https://trumfnetthandel.no/cashback/trumfradissonhotels",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "7,8 % (105.3 poeng / 100kr)",
+              "after": "6,2 % (83.7 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/trumfradissonhotels"
+            }
+          ]
+        },
+        {
+          "key": "domain:no.readly.com",
+          "domain": "no.readly.com",
+          "name": "Readly",
+          "flight": "500 poeng",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/readly/019bc664-90ed-7386-a14b-4ee847a35168",
+          "trumfURL": "",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "250 poeng",
+              "after": "500 poeng",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/readly/019bc664-90ed-7386-a14b-4ee847a35168"
+            }
+          ]
+        },
+        {
+          "key": "domain:siemens-home.bsh-group.com",
+          "domain": "siemens-home.bsh-group.com",
+          "name": "Siemens Home",
+          "flight": "25 poeng / 100kr",
+          "trumf": "9,3 % (125.6 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/siemens/0199c3f9-87a4-73df-9412-b69270133dab",
+          "trumfURL": "https://trumfnetthandel.no/cashback/siemens-trumf",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "14 % (189.0 poeng / 100kr)",
+              "after": "9,3 % (125.6 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/siemens-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:skeidar.no",
+          "domain": "skeidar.no",
+          "name": "Skeidar",
+          "flight": "15 poeng / 100kr",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/skeidar/019cd736-905a-7300-8d5d-ae68b2a4bb95",
+          "trumfURL": "https://trumfnetthandel.no/cashback/skeidar-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "25 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/skeidar/019cd736-905a-7300-8d5d-ae68b2a4bb95"
+            },
+            {
+              "provider": "trumf",
+              "before": "3,9 % (52.6 poeng / 100kr)",
+              "after": "3,1 % (41.9 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/skeidar-trumf"
+            }
+          ]
+        },
+        {
+          "key": "domain:staypro.no",
+          "domain": "staypro.no",
+          "name": "Staypro",
+          "flight": "15 poeng / 100kr",
+          "trumf": "2,3 % (31.0 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/staypro/0189630c-f505-7383-a3ca-f070bfb00deb",
+          "trumfURL": "https://trumfnetthandel.no/cashback/staypro-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "20 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/staypro/0189630c-f505-7383-a3ca-f070bfb00deb"
             }
           ]
         }
