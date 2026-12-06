@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-06",
-      "sourceAt": "2026-12-06T01:37:29.072Z",
+      "sourceAt": "2026-12-06T13:14:22.447Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -3241,7 +3241,7 @@
           "domain": "tigerofsweden.com",
           "name": "Tiger of Sweden",
           "flight": "50 poeng / 100kr",
-          "trumf": "7,8% (105.3 poeng / 100kr)",
+          "trumf": "7,8 % (105.3 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/tiger-of-sweden/01a1b100-4c8c-7358-8d63-3a43843e3d2c",
           "trumfURL": "https://trumfnetthandel.no/cashback/tiger-of-sweden-trumf"
         },
@@ -7489,8 +7489,8 @@
       "date": "2026-12-06",
       "comparedWith": "2026-12-05",
       "baseline": false,
-      "sourceAt": "2026-12-06T01:37:29.072Z",
-      "publishedAt": "2026-12-06T08:10:19.140Z",
+      "sourceAt": "2026-12-06T13:14:22.447Z",
+      "publishedAt": "2026-12-06T20:55:26.116Z",
       "shopCount": 415,
       "added": [],
       "removed": [],
