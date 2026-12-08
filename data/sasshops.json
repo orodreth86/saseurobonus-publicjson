@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:47:52.060Z",
+  "generated_at": "2026-12-08T23:27:50.128Z",
   "shops": [
     {
       "domain": "",
@@ -314,7 +314,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/badno/019ea661-c4a1-73ab-b30f-241205d56b6e",
       "trumfurl": "https://trumfnetthandel.no/cashback/bad-trumf",
       "sasbonus": "15 poeng / 100kr",
-      "trumfbonus": "6,6 % (89.1 poeng / 100kr)"
+      "trumfbonus": "3,5 % (47.3 poeng / 100kr)"
     },
     {
       "domain": "badstil.no",
@@ -1384,7 +1384,7 @@
       "name": "Helly Hansen",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/helly-hansen/018d5538-6322-73d4-bba1-fead8cf1eb29",
       "trumfurl": "https://trumfnetthandel.no/cashback/helly-hansen-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": "Opptil 6,2 % (83.7 poeng / 100kr)"
     },
     {
@@ -2960,7 +2960,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/sky-showtime/01918df2-dab9-710b-8016-dbfec600d48f",
       "trumfurl": "https://trumfnetthandel.no/cashback/skyshowtime-trumf",
       "sasbonus": "500 poeng",
-      "trumfbonus": "Opptil 130 kr (1755.0 poeng)"
+      "trumfbonus": "Opptil 130kr (1755.0 poeng)"
     },
     {
       "domain": "slikkepott.no",
