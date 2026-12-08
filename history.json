@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-08",
-      "sourceAt": "2026-12-07T21:43:17.597Z",
+      "sourceAt": "2026-12-08T10:47:52.060Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -756,7 +756,7 @@
           "key": "domain:dyson.no",
           "domain": "dyson.no",
           "name": "Dyson",
-          "flight": "30 poeng / 100kr",
+          "flight": "15 poeng / 100kr",
           "trumf": "3,1 % (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399",
           "trumfURL": "https://trumfnetthandel.no/cashback/dyson-trumf"
@@ -1387,7 +1387,7 @@
           "domain": "hotels.com",
           "name": "Hotels.com",
           "flight": "",
-          "trumf": "Opptil 11 % (148.5 poeng / 100kr)",
+          "trumf": "Opptil 4,6 % (62.1 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/trumfhotels-no"
         },
@@ -1648,7 +1648,7 @@
           "domain": "kicks.no",
           "name": "KICKS",
           "flight": "50 poeng / 100kr",
-          "trumf": "4,6 % (62.1 poeng / 100kr)",
+          "trumf": "6,2 % (83.7 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kicks/01932f75-1211-7244-b60c-0fe79fd03b46",
           "trumfURL": "https://trumfnetthandel.no/cashback/kicks-trumf"
         },
@@ -2439,7 +2439,7 @@
           "key": "domain:pergolux.no",
           "domain": "pergolux.no",
           "name": "Pergolux",
-          "flight": "50 poeng / 100kr",
+          "flight": "25 poeng / 100kr",
           "trumf": "2,3 % (31.0 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/pergolux/01a0b396-bcad-7228-b050-cc49a5084adb",
           "trumfURL": "https://trumfnetthandel.no/cashback/pergolux-trumf"
@@ -7453,8 +7453,8 @@
       "date": "2026-12-08",
       "comparedWith": "2026-12-07",
       "baseline": false,
-      "sourceAt": "2026-12-07T21:43:17.597Z",
-      "publishedAt": "2026-12-08T02:34:40.679Z",
+      "sourceAt": "2026-12-08T10:47:52.060Z",
+      "publishedAt": "2026-12-08T19:03:32.214Z",
       "shopCount": 411,
       "added": [],
       "removed": [
@@ -7565,6 +7565,23 @@
           ]
         },
         {
+          "key": "domain:dyson.no",
+          "domain": "dyson.no",
+          "name": "Dyson",
+          "flight": "15 poeng / 100kr",
+          "trumf": "3,1 % (41.9 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399",
+          "trumfURL": "https://trumfnetthandel.no/cashback/dyson-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "30 poeng / 100kr",
+              "after": "15 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399"
+            }
+          ]
+        },
+        {
           "key": "domain:fortum.com",
           "domain": "fortum.com",
           "name": "Fortum Strøm",
@@ -7599,11 +7616,28 @@
           ]
         },
         {
+          "key": "domain:hotels.com",
+          "domain": "hotels.com",
+          "name": "Hotels.com",
+          "flight": "",
+          "trumf": "Opptil 4,6 % (62.1 poeng / 100kr)",
+          "flightURL": "",
+          "trumfURL": "https://trumfnetthandel.no/cashback/trumfhotels-no",
+          "offers": [
+            {
+              "provider": "trumf",
+              "before": "Opptil 11 % (148.5 poeng / 100kr)",
+              "after": "Opptil 4,6 % (62.1 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/trumfhotels-no"
+            }
+          ]
+        },
+        {
           "key": "domain:kicks.no",
           "domain": "kicks.no",
           "name": "KICKS",
           "flight": "50 poeng / 100kr",
-          "trumf": "4,6 % (62.1 poeng / 100kr)",
+          "trumf": "6,2 % (83.7 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/kicks/01932f75-1211-7244-b60c-0fe79fd03b46",
           "trumfURL": "https://trumfnetthandel.no/cashback/kicks-trumf",
           "offers": [
@@ -7612,6 +7646,12 @@
               "before": "25 poeng / 100kr",
               "after": "50 poeng / 100kr",
               "url": "https://onlineshopping.flysas.com/nb-NO/butikker/kicks/01932f75-1211-7244-b60c-0fe79fd03b46"
+            },
+            {
+              "provider": "trumf",
+              "before": "4,6 % (62.1 poeng / 100kr)",
+              "after": "6,2 % (83.7 poeng / 100kr)",
+              "url": "https://trumfnetthandel.no/cashback/kicks-trumf"
             }
           ]
         },
@@ -7714,6 +7754,23 @@
               "before": "25 poeng / 100kr",
               "after": "30 poeng / 100kr",
               "url": "https://onlineshopping.flysas.com/nb-NO/butikker/outnorth/01896307-cb70-7078-96e6-9379b454803c"
+            }
+          ]
+        },
+        {
+          "key": "domain:pergolux.no",
+          "domain": "pergolux.no",
+          "name": "Pergolux",
+          "flight": "25 poeng / 100kr",
+          "trumf": "2,3 % (31.0 poeng / 100kr)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/pergolux/01a0b396-bcad-7228-b050-cc49a5084adb",
+          "trumfURL": "https://trumfnetthandel.no/cashback/pergolux-trumf",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "50 poeng / 100kr",
+              "after": "25 poeng / 100kr",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/pergolux/01a0b396-bcad-7228-b050-cc49a5084adb"
             }
           ]
         },
