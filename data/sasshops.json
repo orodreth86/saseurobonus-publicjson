@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:43:17.597Z",
+  "generated_at": "2026-12-08T10:47:52.060Z",
   "shops": [
     {
       "domain": "",
@@ -826,7 +826,7 @@
       "name": "Dyson",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399",
       "trumfurl": "https://trumfnetthandel.no/cashback/dyson-trumf",
-      "sasbonus": "30 poeng / 100kr",
+      "sasbonus": "15 poeng / 100kr",
       "trumfbonus": "3,1 % (41.9 poeng / 100kr)"
     },
     {
@@ -1457,7 +1457,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/trumfhotels-no",
       "sasbonus": "",
-      "trumfbonus": "Opptil 11 % (148.5 poeng / 100kr)"
+      "trumfbonus": "Opptil 4,6 % (62.1 poeng / 100kr)"
     },
     {
       "domain": "hudprodukter.no",
@@ -1718,7 +1718,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/kicks/01932f75-1211-7244-b60c-0fe79fd03b46",
       "trumfurl": "https://trumfnetthandel.no/cashback/kicks-trumf",
       "sasbonus": "50 poeng / 100kr",
-      "trumfbonus": "4,6 % (62.1 poeng / 100kr)"
+      "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
     },
     {
       "domain": "kinogavekort.no",
@@ -2509,7 +2509,7 @@
       "name": "Pergolux",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/pergolux/01a0b396-bcad-7228-b050-cc49a5084adb",
       "trumfurl": "https://trumfnetthandel.no/cashback/pergolux-trumf",
-      "sasbonus": "50 poeng / 100kr",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": "2,3 % (31.0 poeng / 100kr)"
     },
     {
