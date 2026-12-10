@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:52:16.486Z",
+  "generated_at": "2026-12-10T19:30:16.453Z",
   "shops": [
     {
       "domain": "",
@@ -1475,7 +1475,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/hunkemoller/0189630a-b3f1-7132-b07f-16beb096de9f",
       "trumfurl": "https://trumfnetthandel.no/cashback/hunkemoller-trumf",
       "sasbonus": "25 poeng / 100kr",
-      "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
+      "trumfbonus": "5,4% (72.9 poeng / 100kr)"
     },
     {
       "domain": "husqvarna.com",
@@ -3400,7 +3400,7 @@
       "name": "Under Armour",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/under-amour/0189630a-c0fe-73f3-8174-eaf25c05c750",
       "trumfurl": "",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": ""
     },
     {
