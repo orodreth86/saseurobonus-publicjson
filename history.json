@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-11",
-      "sourceAt": "2026-12-10T19:30:16.453Z",
+      "sourceAt": "2026-12-11T10:07:13.025Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -1414,7 +1414,7 @@
           "domain": "hunkemoller.no",
           "name": "Hunkemøller",
           "flight": "25 poeng / 100kr",
-          "trumf": "5,4% (72.9 poeng / 100kr)",
+          "trumf": "5,4 % (72.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/hunkemoller/0189630a-b3f1-7132-b07f-16beb096de9f",
           "trumfURL": "https://trumfnetthandel.no/cashback/hunkemoller-trumf"
         },
@@ -7399,8 +7399,8 @@
       "date": "2026-12-11",
       "comparedWith": "2026-12-10",
       "baseline": false,
-      "sourceAt": "2026-12-10T19:30:16.453Z",
-      "publishedAt": "2026-12-10T23:31:01.979Z",
+      "sourceAt": "2026-12-11T10:07:13.025Z",
+      "publishedAt": "2026-12-11T15:46:19.886Z",
       "shopCount": 410,
       "added": [],
       "removed": [],
