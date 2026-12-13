@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-13",
-      "sourceAt": "2026-12-12T23:58:08.969Z",
+      "sourceAt": "2026-12-13T13:10:45.530Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -874,7 +874,7 @@
           "domain": "engrospris.no",
           "name": "Engrospris",
           "flight": "",
-          "trumf": "Opptil 15,6% (210.6 poeng / 100kr)",
+          "trumf": "Opptil 15,6 % (210.6 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/engrospris-trumf"
         },
@@ -7399,8 +7399,8 @@
       "date": "2026-12-13",
       "comparedWith": "2026-12-12",
       "baseline": false,
-      "sourceAt": "2026-12-12T23:58:08.969Z",
-      "publishedAt": "2026-12-13T04:54:52.656Z",
+      "sourceAt": "2026-12-13T13:10:45.530Z",
+      "publishedAt": "2026-12-13T22:15:31.705Z",
       "shopCount": 410,
       "added": [],
       "removed": [],
