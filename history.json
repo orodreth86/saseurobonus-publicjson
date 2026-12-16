@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-16",
-      "sourceAt": "2026-12-16T03:38:52.941Z",
+      "sourceAt": "2026-12-16T15:17:10.376Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -711,7 +711,7 @@
           "key": "domain:disneyplus.com",
           "domain": "disneyplus.com",
           "name": "Disney+",
-          "flight": "300 poeng",
+          "flight": "2000 poeng",
           "trumf": "Opptil 195 kr (2632.5 poeng)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/disney+-1/0189630f-3511-7083-a0a4-a815ddbbba38",
           "trumfURL": "https://trumfnetthandel.no/cashback/disney-trumfa"
@@ -7399,8 +7399,8 @@
       "date": "2026-12-16",
       "comparedWith": "2026-12-15",
       "baseline": false,
-      "sourceAt": "2026-12-16T03:38:52.941Z",
-      "publishedAt": "2026-12-16T08:49:53.411Z",
+      "sourceAt": "2026-12-16T15:17:10.376Z",
+      "publishedAt": "2026-12-16T21:23:17.649Z",
       "shopCount": 410,
       "added": [
         {
@@ -7425,6 +7425,23 @@
         }
       ],
       "changed": [
+        {
+          "key": "domain:disneyplus.com",
+          "domain": "disneyplus.com",
+          "name": "Disney+",
+          "flight": "2000 poeng",
+          "trumf": "Opptil 195 kr (2632.5 poeng)",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/disney+-1/0189630f-3511-7083-a0a4-a815ddbbba38",
+          "trumfURL": "https://trumfnetthandel.no/cashback/disney-trumfa",
+          "offers": [
+            {
+              "provider": "flight",
+              "before": "300 poeng",
+              "after": "2000 poeng",
+              "url": "https://onlineshopping.flysas.com/nb-NO/butikker/disney+-1/0189630f-3511-7083-a0a4-a815ddbbba38"
+            }
+          ]
+        },
         {
           "key": "domain:ishavskraft.no",
           "domain": "ishavskraft.no",
