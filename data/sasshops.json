@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:56:02.433Z",
+  "generated_at": "2026-12-16T03:38:52.941Z",
   "shops": [
     {
       "domain": "",
@@ -62,6 +62,15 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/mytheresa/019edad6-5e38-7178-ae89-d222ff519417",
       "trumfurl": "",
       "sasbonus": "15 poeng / 100kr",
+      "trumfbonus": ""
+    },
+    {
+      "domain": "",
+      "slug": "object",
+      "name": "OBJECT",
+      "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/object/01a27947-a496-7c7e-8615-ed05f821c658",
+      "trumfurl": "",
+      "sasbonus": "25 poeng / 100kr",
       "trumfbonus": ""
     },
     {
@@ -952,7 +961,7 @@
       "name": "Puma",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/puma/01896311-6dc5-71e3-913b-755e3e93a3f2",
       "trumfurl": "https://trumfnetthandel.no/cashback/puma-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": "3,1 % (41.9 poeng / 100kr)"
     },
     {
@@ -1609,7 +1618,7 @@
       "name": "Ishavskraft strøm",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/ishavskraft-strøm/01896311-52f1-73e7-808c-3b4e7aea9371",
       "trumfurl": "",
-      "sasbonus": "2000 poeng",
+      "sasbonus": "4000 poeng",
       "trumfbonus": ""
     },
     {
@@ -1879,7 +1888,7 @@
       "name": "Lensway",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/lensway/01896307-db4b-7046-b660-cca58f3d53f2",
       "trumfurl": "https://trumfnetthandel.no/cashback/lensway-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": "10,1 % (136.3 poeng / 100kr)"
     },
     {
@@ -3377,15 +3386,6 @@
       "trumfbonus": ""
     },
     {
-      "domain": "truestory.no",
-      "slug": "truestory",
-      "name": "Truestory",
-      "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/truestory/01896310-c5df-7232-a2dc-589b6cddbee7",
-      "trumfurl": "",
-      "sasbonus": "25 poeng / 100kr",
-      "trumfbonus": ""
-    },
-    {
       "domain": "ttline.com",
       "slug": "tt-line",
       "name": "TT-line",
@@ -3445,7 +3445,7 @@
       "name": "Vakre Vene",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/vakre-vene/019be5ba-a3a8-7123-9165-fc4aa24f2604",
       "trumfurl": "https://trumfnetthandel.no/cashback/vakre-vene-trumf",
-      "sasbonus": "25 poeng / 100kr",
+      "sasbonus": "50 poeng / 100kr",
       "trumfbonus": "5,4 % (72.9 poeng / 100kr)"
     },
     {
@@ -3643,7 +3643,7 @@
       "name": "Trøndermobil",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/trondermobil/019fdc53-27e8-718c-96ec-7a21ea0cc9f2",
       "trumfurl": "",
-      "sasbonus": "3000 poeng",
+      "sasbonus": "2000 poeng",
       "trumfbonus": ""
     },
     {
