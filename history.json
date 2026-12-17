@@ -2,8 +2,8 @@
   "version": 1,
   "snapshots": [
     {
-      "date": "2026-12-16",
-      "sourceAt": "2026-12-16T15:17:10.376Z",
+      "date": "2026-12-17",
+      "sourceAt": "2026-12-17T05:38:36.472Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -3698,8 +3698,8 @@
       ]
     },
     {
-      "date": "2026-12-15",
-      "sourceAt": "2026-12-15T04:56:02.433Z",
+      "date": "2026-12-16",
+      "sourceAt": "2026-12-16T15:17:10.376Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -4407,7 +4407,7 @@
           "key": "domain:disneyplus.com",
           "domain": "disneyplus.com",
           "name": "Disney+",
-          "flight": "300 poeng",
+          "flight": "2000 poeng",
           "trumf": "Opptil 195 kr (2632.5 poeng)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/disney+-1/0189630f-3511-7083-a0a4-a815ddbbba38",
           "trumfURL": "https://trumfnetthandel.no/cashback/disney-trumfa"
@@ -4587,7 +4587,7 @@
           "key": "domain:eu.puma.com",
           "domain": "eu.puma.com",
           "name": "Puma",
-          "flight": "25 poeng / 100kr",
+          "flight": "50 poeng / 100kr",
           "trumf": "3,1 % (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/puma/01896311-6dc5-71e3-913b-755e3e93a3f2",
           "trumfURL": "https://trumfnetthandel.no/cashback/puma-trumf"
@@ -5244,7 +5244,7 @@
           "key": "domain:ishavskraft.no",
           "domain": "ishavskraft.no",
           "name": "Ishavskraft strøm",
-          "flight": "2000 poeng",
+          "flight": "4000 poeng",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/ishavskraft-str%C3%B8m/01896311-52f1-73e7-808c-3b4e7aea9371",
           "trumfURL": ""
@@ -5514,7 +5514,7 @@
           "key": "domain:lensway.no",
           "domain": "lensway.no",
           "name": "Lensway",
-          "flight": "25 poeng / 100kr",
+          "flight": "50 poeng / 100kr",
           "trumf": "10,1 % (136.3 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/lensway/01896307-db4b-7046-b660-cca58f3d53f2",
           "trumfURL": "https://trumfnetthandel.no/cashback/lensway-trumf"
@@ -7014,15 +7014,6 @@
           "trumfURL": ""
         },
         {
-          "key": "domain:truestory.no",
-          "domain": "truestory.no",
-          "name": "Truestory",
-          "flight": "25 poeng / 100kr",
-          "trumf": "",
-          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/truestory/01896310-c5df-7232-a2dc-589b6cddbee7",
-          "trumfURL": ""
-        },
-        {
           "key": "domain:ttline.com",
           "domain": "ttline.com",
           "name": "TT-line",
@@ -7080,7 +7071,7 @@
           "key": "domain:vakrevene.no",
           "domain": "vakrevene.no",
           "name": "Vakre Vene",
-          "flight": "25 poeng / 100kr",
+          "flight": "50 poeng / 100kr",
           "trumf": "5,4 % (72.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/vakre-vene/019be5ba-a3a8-7123-9165-fc4aa24f2604",
           "trumfURL": "https://trumfnetthandel.no/cashback/vakre-vene-trumf"
@@ -7278,7 +7269,7 @@
           "key": "domain:xn--trndermobil-hgb.no",
           "domain": "xn--trndermobil-hgb.no",
           "name": "Trøndermobil",
-          "flight": "3000 poeng",
+          "flight": "2000 poeng",
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/trondermobil/019fdc53-27e8-718c-96ec-7a21ea0cc9f2",
           "trumfURL": ""
@@ -7390,11 +7381,31 @@
           "trumf": "",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/camper/01a20e0b-8eb6-7c93-b2f6-1cdebdf0b0cb",
           "trumfURL": ""
+        },
+        {
+          "key": "flight:01a27947-a496-7c7e-8615-ed05f821c658",
+          "domain": "",
+          "name": "OBJECT",
+          "flight": "25 poeng / 100kr",
+          "trumf": "",
+          "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/object/01a27947-a496-7c7e-8615-ed05f821c658",
+          "trumfURL": ""
         }
       ]
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-17",
+      "comparedWith": "2026-12-16",
+      "baseline": false,
+      "sourceAt": "2026-12-17T05:38:36.472Z",
+      "publishedAt": "2026-12-17T06:36:07.830Z",
+      "shopCount": 410,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
     {
       "date": "2026-12-16",
       "comparedWith": "2026-12-15",
