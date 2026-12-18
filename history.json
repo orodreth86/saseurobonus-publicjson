@@ -2,8 +2,8 @@
   "version": 1,
   "snapshots": [
     {
-      "date": "2026-12-17",
-      "sourceAt": "2026-12-17T20:29:00.223Z",
+      "date": "2026-12-18",
+      "sourceAt": "2026-12-18T05:03:12.197Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -3698,8 +3698,8 @@
       ]
     },
     {
-      "date": "2026-12-16",
-      "sourceAt": "2026-12-16T15:17:10.376Z",
+      "date": "2026-12-17",
+      "sourceAt": "2026-12-17T20:29:00.223Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -7395,6 +7395,17 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-18",
+      "comparedWith": "2026-12-17",
+      "baseline": false,
+      "sourceAt": "2026-12-18T05:03:12.197Z",
+      "publishedAt": "2026-12-18T05:54:01.723Z",
+      "shopCount": 410,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
     {
       "date": "2026-12-17",
       "comparedWith": "2026-12-16",
