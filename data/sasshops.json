@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:56:09.528Z",
+  "generated_at": "2026-12-20T04:44:55.447Z",
   "shops": [
     {
       "domain": "",
@@ -673,7 +673,7 @@
       "name": "CS Megastore",
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/computersalg/0189630e-21d9-70b4-9f7a-92a6704964ac",
       "trumfurl": "https://trumfnetthandel.no/cashback/cs-megastore-trumf",
-      "sasbonus": "20 poeng / 100kr",
+      "sasbonus": "10 poeng / 100kr",
       "trumfbonus": "1,5 % (20.3 poeng / 100kr)"
     },
     {
@@ -2690,7 +2690,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/risskov-bilferietrumf",
       "sasbonus": "",
-      "trumfbonus": "3,9% (52.6 poeng / 100kr)"
+      "trumfbonus": "3,9 % (52.6 poeng / 100kr)"
     },
     {
       "domain": "ritohobby.no",
