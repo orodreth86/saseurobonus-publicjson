@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-23",
-      "sourceAt": "2026-12-23T00:20:55.894Z",
+      "sourceAt": "2026-12-23T11:21:35.395Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -1081,7 +1081,7 @@
           "domain": "foto.no",
           "name": "Foto.no",
           "flight": "10 poeng / 100kr",
-          "trumf": "Opptil 4,6% (62.1 poeng / 100kr)",
+          "trumf": "Opptil 4,6 % (62.1 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/fotono/019f1dc6-1a6f-712c-9f9d-8b832b053cc4",
           "trumfURL": "https://trumfnetthandel.no/cashback/fotono-trumf"
         },
@@ -2503,7 +2503,7 @@
           "domain": "primevideo.com",
           "name": "Prime Video",
           "flight": "",
-          "trumf": "25 kr (337.5 poeng)",
+          "trumf": "25kr (337.5 poeng)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/prime-video-trumf"
         },
@@ -7399,8 +7399,8 @@
       "date": "2026-12-23",
       "comparedWith": "2026-12-22",
       "baseline": false,
-      "sourceAt": "2026-12-23T00:20:55.894Z",
-      "publishedAt": "2026-12-23T06:32:17.773Z",
+      "sourceAt": "2026-12-23T11:21:35.395Z",
+      "publishedAt": "2026-12-23T14:19:48.596Z",
       "shopCount": 410,
       "added": [],
       "removed": [],
