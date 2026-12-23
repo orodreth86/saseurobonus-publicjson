@@ -2,8 +2,8 @@
   "version": 1,
   "snapshots": [
     {
-      "date": "2026-12-23",
-      "sourceAt": "2026-12-23T11:21:35.395Z",
+      "date": "2026-12-24",
+      "sourceAt": "2026-12-23T18:55:53.712Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -3698,8 +3698,8 @@
       ]
     },
     {
-      "date": "2026-12-22",
-      "sourceAt": "2026-12-22T11:21:06.185Z",
+      "date": "2026-12-23",
+      "sourceAt": "2026-12-23T11:21:35.395Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -4948,7 +4948,7 @@
           "domain": "haglofs.com",
           "name": "Haglöfs",
           "flight": "25 poeng / 100kr",
-          "trumf": "6,2% (83.7 poeng / 100kr)",
+          "trumf": "6,2 % (83.7 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/haglofs/018f1a0b-1749-708d-bbec-9aa03594b3b0",
           "trumfURL": "https://trumfnetthandel.no/cashback/haglofs-trumf"
         },
@@ -5109,7 +5109,7 @@
           "key": "domain:husqvarna.com",
           "domain": "husqvarna.com",
           "name": "Husqvarna",
-          "flight": "25 poeng / 100kr",
+          "flight": "50 poeng / 100kr",
           "trumf": "3,9 % (52.6 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/husqvarna/019d713b-929f-7136-98ba-83fb547332ef",
           "trumfURL": "https://trumfnetthandel.no/cashback/husqvarna-trumf"
@@ -5893,7 +5893,7 @@
           "domain": "no.harmankardon.com",
           "name": "Harman Kardon",
           "flight": "15 poeng / 100kr",
-          "trumf": "3,1 % (41.9 poeng / 100kr)",
+          "trumf": "3,1% (41.9 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/harman-kardon/0189630e-44e6-7162-ae73-4bfd5722176c",
           "trumfURL": "https://trumfnetthandel.no/cashback/harman-kardon-trumf"
         },
@@ -5902,7 +5902,7 @@
           "domain": "no.jbl.com",
           "name": "JBL",
           "flight": "",
-          "trumf": "3,9 % (52.6 poeng / 100kr)",
+          "trumf": "3,9% (52.6 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/jbl-trumf"
         },
@@ -6199,7 +6199,7 @@
           "domain": "primevideo.com",
           "name": "Prime Video",
           "flight": "",
-          "trumf": "25 kr (337.5 poeng)",
+          "trumf": "25kr (337.5 poeng)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/prime-video-trumf"
         },
@@ -7395,6 +7395,17 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-24",
+      "comparedWith": "2026-12-23",
+      "baseline": false,
+      "sourceAt": "2026-12-23T18:55:53.712Z",
+      "publishedAt": "2026-12-23T23:30:01.281Z",
+      "shopCount": 410,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
     {
       "date": "2026-12-23",
       "comparedWith": "2026-12-22",
