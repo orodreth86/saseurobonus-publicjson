@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:20:55.894Z",
+  "generated_at": "2026-12-23T11:21:35.395Z",
   "shops": [
     {
       "domain": "",
@@ -1160,7 +1160,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/fotono/019f1dc6-1a6f-712c-9f9d-8b832b053cc4",
       "trumfurl": "https://trumfnetthandel.no/cashback/fotono-trumf",
       "sasbonus": "10 poeng / 100kr",
-      "trumfbonus": "Opptil 4,6% (62.1 poeng / 100kr)"
+      "trumfbonus": "Opptil 4,6 % (62.1 poeng / 100kr)"
     },
     {
       "domain": "fotoknudsen.no",
@@ -2582,7 +2582,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/prime-video-trumf",
       "sasbonus": "",
-      "trumfbonus": "25 kr (337.5 poeng)"
+      "trumfbonus": "25kr (337.5 poeng)"
     },
     {
       "domain": "proshop.no",
