@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-24",
-      "sourceAt": "2026-12-24T00:10:22.844Z",
+      "sourceAt": "2026-12-24T18:38:32.570Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -2503,7 +2503,7 @@
           "domain": "primevideo.com",
           "name": "Prime Video",
           "flight": "",
-          "trumf": "25kr (337.5 poeng)",
+          "trumf": "25 kr (337.5 poeng)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/prime-video-trumf"
         },
@@ -7399,8 +7399,8 @@
       "date": "2026-12-24",
       "comparedWith": "2026-12-23",
       "baseline": false,
-      "sourceAt": "2026-12-24T00:10:22.844Z",
-      "publishedAt": "2026-12-24T06:42:30.993Z",
+      "sourceAt": "2026-12-24T18:38:32.570Z",
+      "publishedAt": "2026-12-24T19:14:20.299Z",
       "shopCount": 410,
       "added": [],
       "removed": [],
