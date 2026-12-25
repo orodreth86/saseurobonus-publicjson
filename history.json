@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-25",
-      "sourceAt": "2026-12-25T05:44:06.009Z",
+      "sourceAt": "2026-12-25T15:37:50.767Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -7399,8 +7399,8 @@
       "date": "2026-12-25",
       "comparedWith": "2026-12-24",
       "baseline": false,
-      "sourceAt": "2026-12-25T05:44:06.009Z",
-      "publishedAt": "2026-12-25T06:57:18.938Z",
+      "sourceAt": "2026-12-25T15:37:50.767Z",
+      "publishedAt": "2026-12-25T18:59:33.114Z",
       "shopCount": 410,
       "added": [],
       "removed": [],
