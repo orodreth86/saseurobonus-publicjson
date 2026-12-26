@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:15:20.854Z",
+  "generated_at": "2026-12-26T05:39:02.022Z",
   "shops": [
     {
       "domain": "",
@@ -1277,7 +1277,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/go-nordic-cruiseline/019ea65a-1842-727b-9ed2-0e4088e7259b",
       "trumfurl": "https://trumfnetthandel.no/cashback/go-nordic-cruiseline-trumf",
       "sasbonus": "15 poeng / 100kr",
-      "trumfbonus": "3,7% (50.0 poeng / 100kr)"
+      "trumfbonus": "3,7 % (50.0 poeng / 100kr)"
     },
     {
       "domain": "greatlife.no",
@@ -3185,7 +3185,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/storytel-trumf",
       "sasbonus": "",
-      "trumfbonus": "50 kr (675.0 poeng)"
+      "trumfbonus": "50kr (675.0 poeng)"
     },
     {
       "domain": "strawberry.no",
