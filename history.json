@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-12-29",
-      "sourceAt": "2026-12-29T02:53:33.237Z",
+      "sourceAt": "2026-12-29T12:18:41.923Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -1045,7 +1045,7 @@
           "domain": "foodstuff.no",
           "name": "Foodstuff",
           "flight": "",
-          "trumf": "7,8% (105.3 poeng / 100kr)",
+          "trumf": "7,8 % (105.3 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/foodstuff-trumf"
         },
@@ -1216,7 +1216,7 @@
           "domain": "grontfokus.no",
           "name": "Grønt Fokus",
           "flight": "",
-          "trumf": "1,5 % (20.3 poeng / 100kr)",
+          "trumf": "1,5% (20.3 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/gront-fokus-trumf"
         },
@@ -1738,7 +1738,7 @@
           "domain": "lampemesteren.no",
           "name": "Lampemesteren",
           "flight": "25 poeng / 100kr",
-          "trumf": "Opptil 6,2 % (83.7 poeng / 100kr)",
+          "trumf": "Opptil 6,2% (83.7 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/lampemesteren/01896308-b758-703a-8f2a-7d8ab49b690e",
           "trumfURL": "https://trumfnetthandel.no/cashback/lampemesteren-trumf"
         },
@@ -7399,8 +7399,8 @@
       "date": "2026-12-29",
       "comparedWith": "2026-12-28",
       "baseline": false,
-      "sourceAt": "2026-12-29T02:53:33.237Z",
-      "publishedAt": "2026-12-29T07:39:46.215Z",
+      "sourceAt": "2026-12-29T12:18:41.923Z",
+      "publishedAt": "2026-12-29T20:28:01.607Z",
       "shopCount": 410,
       "added": [],
       "removed": [],
