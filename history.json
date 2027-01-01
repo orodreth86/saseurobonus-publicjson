@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2027-01-01",
-      "sourceAt": "2027-01-01T01:20:32.653Z",
+      "sourceAt": "2027-01-01T12:35:31.002Z",
       "shops": [
         {
           "key": "domain:aarke.com",
@@ -352,7 +352,7 @@
           "domain": "bikbok.com",
           "name": "Bik Bok",
           "flight": "25 poeng / 100kr",
-          "trumf": "4,6 % (62.1 poeng / 100kr)",
+          "trumf": "4,6% (62.1 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/bik-bok/01896309-6122-73a7-8776-d8d505e679d5",
           "trumfURL": "https://trumfnetthandel.no/cashback/bik-bok-trumf"
         },
@@ -1792,7 +1792,7 @@
           "domain": "lenovo.com",
           "name": "Lenovo",
           "flight": "10 poeng / 100kr",
-          "trumf": "2,3% (31.0 poeng / 100kr)",
+          "trumf": "2,3 % (31.0 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/lenovo-2/01896311-859b-70f9-876a-a52c61ec5e5a",
           "trumfURL": "https://trumfnetthandel.no/cashback/lenovo-trumf"
         },
@@ -3421,7 +3421,7 @@
           "domain": "vikingfootwear.com",
           "name": "Viking Footwear",
           "flight": "",
-          "trumf": "5,8 % (78.3 poeng / 100kr)",
+          "trumf": "5,8% (78.3 poeng / 100kr)",
           "flightURL": "",
           "trumfURL": "https://trumfnetthandel.no/cashback/viking-footwear"
         },
@@ -3511,7 +3511,7 @@
           "domain": "watery.no",
           "name": "Watery",
           "flight": "25 poeng / 100kr",
-          "trumf": "Opptil 9,3 % (125.6 poeng / 100kr)",
+          "trumf": "Opptil 9,3% (125.6 poeng / 100kr)",
           "flightURL": "https://onlineshopping.flysas.com/nb-NO/butikker/watery/0189630e-696e-72ee-9f35-c16d8e6c5924",
           "trumfURL": "https://trumfnetthandel.no/cashback/watery-trumf"
         },
@@ -7399,8 +7399,8 @@
       "date": "2027-01-01",
       "comparedWith": "2026-12-31",
       "baseline": false,
-      "sourceAt": "2027-01-01T01:20:32.653Z",
-      "publishedAt": "2027-01-01T07:38:14.207Z",
+      "sourceAt": "2027-01-01T12:35:31.002Z",
+      "publishedAt": "2027-01-01T20:29:03.687Z",
       "shopCount": 410,
       "added": [],
       "removed": [],
