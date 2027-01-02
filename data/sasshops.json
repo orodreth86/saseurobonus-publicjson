@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:07:10.189Z",
+  "generated_at": "2027-01-02T05:52:15.404Z",
   "shops": [
     {
       "domain": "",
@@ -431,7 +431,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/bik-bok/01896309-6122-73a7-8776-d8d505e679d5",
       "trumfurl": "https://trumfnetthandel.no/cashback/bik-bok-trumf",
       "sasbonus": "25 poeng / 100kr",
-      "trumfbonus": "4,6% (62.1 poeng / 100kr)"
+      "trumfbonus": "4,6 % (62.1 poeng / 100kr)"
     },
     {
       "domain": "bildeler.no",
@@ -2807,7 +2807,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/sf-anytime-trumf",
       "sasbonus": "",
-      "trumfbonus": "5 kr (67.5 poeng)"
+      "trumfbonus": "5kr (67.5 poeng)"
     },
     {
       "domain": "shampoohuset.no",
@@ -3311,7 +3311,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/timarco/01896308-7f87-71ee-b3bc-53cb7efe268f",
       "trumfurl": "https://trumfnetthandel.no/cashback/timarcotrumf",
       "sasbonus": "25 poeng / 100kr",
-      "trumfbonus": "6,2 % (83.7 poeng / 100kr)"
+      "trumfbonus": "8,5% (114.8 poeng / 100kr)"
     },
     {
       "domain": "tirendo.no",
@@ -3500,7 +3500,7 @@
       "sasurl": "",
       "trumfurl": "https://trumfnetthandel.no/cashback/viking-footwear",
       "sasbonus": "",
-      "trumfbonus": "5,8% (78.3 poeng / 100kr)"
+      "trumfbonus": "5,8 % (78.3 poeng / 100kr)"
     },
     {
       "domain": "vinlagringskompaniet.no",
@@ -3590,7 +3590,7 @@
       "sasurl": "https://onlineshopping.flysas.com/nb-NO/butikker/watery/0189630e-696e-72ee-9f35-c16d8e6c5924",
       "trumfurl": "https://trumfnetthandel.no/cashback/watery-trumf",
       "sasbonus": "25 poeng / 100kr",
-      "trumfbonus": "Opptil 9,3% (125.6 poeng / 100kr)"
+      "trumfbonus": "Opptil 9,3 % (125.6 poeng / 100kr)"
     },
     {
       "domain": "weekday.com",
